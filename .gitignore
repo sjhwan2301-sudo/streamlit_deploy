@@ -1,0 +1,9 @@
+# Streamlit secrets (로컬 API 키)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
